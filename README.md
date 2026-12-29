@@ -10,9 +10,9 @@
 空间歌词 · 动态环境音效 · 游戏内音乐控制</p>
 
 <p align="center">
-  <a href="https://api.gitcode.com/api/v5/repos/bacue/EchoWisp/releases/setup-v1.2.1/attach_files/EchoWisp_Setup_v1.2.1_Windows_x64.exe/download"><strong>下载安装助手（国内）</strong></a>
+  <a href="(https://gitcode.com/bacue/EchoWisp/releases)"><strong>下载安装助手（国内）</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://gitcode.com/bacue/EchoWisp/releases"><strong>下载安装助手（GitHub）</strong></a>
+  <a href="(https://github.com/bacue123/EchoWisp/releases/tag/setup-v1.2.1)"><strong>下载安装助手（GitHub）</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/bacue123/EchoWisp/releases">版本发布</a>
   &nbsp;·&nbsp;
