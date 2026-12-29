@@ -10,7 +10,9 @@
 空间歌词 · 动态环境音效 · 游戏内音乐控制</p>
 
 <p align="center">
-  <a href="https://github.com/bacue123/EchoWisp/releases/tag/setup-v1.1.0"><strong>下载安装助手</strong></a>
+  <a href="https://api.gitcode.com/api/v5/repos/bacue/EchoWisp/releases/setup-v1.2.1/attach_files/EchoWisp_Setup_v1.2.1_Windows_x64.exe/download"><strong>下载安装助手（国内）</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/bacue123/EchoWisp/releases/download/setup-v1.2.1/EchoWisp_Setup_v1.2.1_Windows_x64.exe"><strong>下载安装助手（GitHub）</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/bacue123/EchoWisp/releases">版本发布</a>
   &nbsp;·&nbsp;
@@ -52,36 +54,47 @@
 - 支持播放进度查看、定位与音量滑块；低音量段可进行 0.1% 微调。
 - 自动按歌曲 ID 获取歌词，支持本地歌词及游戏内重新查询。
 - 登录后，可在游戏中完成日常播放操作，无需每次切换到音乐网页。
+- 有正式新版时，在游戏画面左下角显示一次更新提醒；不自动下载、不打断操作。
 
 ## 下载与安装
 
 **适用环境：Windows x64 · 魔兽世界无限。** 当前为公开测试阶段，建议使用全屏窗口化模式。
 
-| 下载项 | 说明 |
+### 只下载一个文件就够了
+
+> **普通玩家只需下载 `EchoWisp_Setup_v1.2.1_Windows_x64.exe`，无需下载插件 ZIP、源码、SHA-256 或其他附件。**
+>
+> 安装助手会自动检查并安装最新的随境插件与播放器，也会检查自身更新。无需安装 Python，无需手动复制文件。
+
+| 下载入口 | 说明 |
 | --- | --- |
-| [随境安装助手 v1.1.0](https://github.com/bacue123/EchoWisp/releases/tag/setup-v1.1.0) | **推荐。** 下载一次，后续可直接检查插件更新、安装或卸载。 |
-| [随境插件 v0.24.0](https://github.com/bacue123/EchoWisp/releases/tag/v0.24.0) | 适合手动安装或在安装助手无法联网时使用。 |
-| [全部发布版本与更新记录](https://github.com/bacue123/EchoWisp/releases) | 每个版本的安装包及校验文件。 |
+| [国内下载 · 安装助手 EXE](https://api.gitcode.com/api/v5/repos/bacue/EchoWisp/releases/setup-v1.2.1/attach_files/EchoWisp_Setup_v1.2.1_Windows_x64.exe/download) | 推荐国内玩家使用 GitCode |
+| [GitHub 下载 · 安装助手 EXE](https://github.com/bacue123/EchoWisp/releases/download/setup-v1.2.1/EchoWisp_Setup_v1.2.1_Windows_x64.exe) | 备用下载 |
+| [国内发布页](https://gitcode.com/bacue/EchoWisp/releases) / [GitHub 发布页](https://github.com/bacue123/EchoWisp/releases) | 查看更新记录或离线安装包 |
 
 ### 使用安装助手（推荐）
 
-1. 从发布页下载 Windows x64 安装助手并解压。
-2. 完全退出魔兽世界，双击安装助手 EXE。
-3. 选择实际游玩的魔兽世界客户端目录。
-4. 点击「安装 / 更新」，按提示完成操作。
-5. 进入游戏，启用 **EchoWisp Lens** 插件；点击左上角「启动随境」，或输入 `/ewc` 打开面板。
-6. 首次使用时，通过网易云音乐 App 扫描二维码并确认登录。
+1. 下载上述 Windows x64 EXE，放在有写权限的普通文件夹中，直接双击运行（无需解压）。
+2. 完全退出魔兽世界，选择实际游玩的魔兽世界客户端目录。
+3. 点击「安装 / 更新」，按提示完成操作。
+4. 进入游戏，启用 **EchoWisp Lens** 插件；点击左上角「启动随境」，或输入 `/ewc` 打开面板。
+5. 首次使用时，通过网易云音乐 App 扫描二维码并确认登录。
 
-安装助手内置运行环境，无需额外安装 Python。启用游戏内启动功能后，会注册当前用户的 Windows 登录启动项；可随时在随境设置中关闭。它优先访问 GitHub，网络失败时尝试备用镜像。镜像的实际可用性取决于网络状况，必要时可使用本地 ZIP 安装。
+已有随境的玩家不需要先卸载。安装助手会迁移旧版文件、备份并保留账号、设置与本地歌词。通过插件管理器安装的纯插件可继续由该管理器维护。启用游戏内启动功能后，会注册当前用户的 Windows 登录启动项，可随时关闭。
 
-### 手动安装 / 更新
+安装助手优先尝试 GitCode，并同时查询 GitHub；网络失败时，可下载完整 Bundle ZIP，在安装助手中选择本地安装。发现新的安装助手版本时，确认更新即可替换并重启。
 
-1. 退出游戏和旧版随境；手动更新前在旧版随境设置中关闭随游戏启动。
-2. 将完整的 `EchoWispLens` 文件夹放到所玩客户端的 `Interface/AddOns/` 目录。
-3. 首次安装或更换目录后，运行插件目录内的 `EchoWisp.exe`，按提示启用游戏内启动功能。
-4. 进入游戏启用插件。更新时请整体替换插件文件夹，不要混合不同版本的 Lua、播放器和歌词组件。
+### CurseForge / 第三方插件管理器用户
 
-已有账号及本机设置通常可保留。安装助手会备份旧版；手动替换前建议自行备份旧文件夹。
+纯插件包只含游戏内 Lua 插件，不包含 Windows 播放器。首次点击「启动随境」时，如尚未安装独立播放器，将提示下载地址。运行安装助手即可补齐播放器；纯插件仍由原管理器更新。
+
+### 其他附件（仅高级用途）
+
+- `EchoWisp_Setup_v1.2.1_Windows_x64.zip`：自动更新使用的压缩包，或无法直接下载 EXE 时的备用入口。
+- `EchoWisp_Bundle_v0.25.1_Windows_x64.zip`：完整离线安装包，交由安装助手安装。
+- `EchoWisp_Addon_v0.25.1.zip`：纯游戏插件（不含播放器）。
+- `*.sha256`：完整性校验文件，由安装助手自动读取；普通玩家无需手动下载。
+- `*Source*.zip`、Source code (zip/tar.gz)：源码，仅供开发或查看。
 
 ## 使用说明与限制
 
